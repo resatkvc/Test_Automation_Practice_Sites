@@ -105,3 +105,4 @@ This list is continuously updated. Feel free to contribute by submitting a pull 
 | [Tricentis Obstacle Course](https://obstaclecourse.tricentis.com/) | Sertifikalı otomasyon eğitimi için birebir. |
 | [Sunny Meadows B&B](https://sunnymeadows.netlify.app/) | React tabanlı modern frontend + API testi için uygundur. |
 | [Black Box Puzzles](https://blackboxpuzzles.io/) | Exploratory testing için basit ama zorlu bulmacalar içerir. |
+| [Order Arrival Test Kit](https://quicksummit.net/order-arrival-test/) | Yedi senaryoda sipariş numaralarını ve 15 dakikalık süre sınırını tarayıcıda veya yerel bir sunucuda Bruno ve Postman ile test edebilirsiniz. |
