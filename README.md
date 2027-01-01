@@ -42,6 +42,7 @@ This list is continuously updated. Feel free to contribute by submitting a pull 
 | [CandyMapper](https://candymapper.com/) | Dinamik veri UI senaryoları için ideal. |
 | [Automation Camp Playground](https://automation.camp/playground/) | UI etkileşimleri odaklı bir playground. |
 | [SelectorsHub](https://selectorshub.com/xpath-practice-page/) | XPath/CSS selector pratiği için hazırlanmış özel site. |
+| [Form Receipt Lab](https://efancyllc.github.io/form-receipt-lab/) | Çift gönderim ve yanıt kaybı dahil beş senaryoda kaç kayıt oluştuğunu gösteren form simülasyonu (İngilizce). |
 
 
 ## 🔗 API Test Siteleri
